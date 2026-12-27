@@ -1,0 +1,39 @@
+name: 问题反馈 / Bug report
+description: 安装、复制、转发或托盘行为不符合预期
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "只使用虚构示例。不要提交聊天截图、真实文件、账号路径或完整 JSON。涉及隐私请使用 Security 私密报告。"
+  - type: dropdown
+    id: component
+    attributes:
+      label: 功能 / Component
+      options:
+        - 安装与卸载 / Setup
+        - 微信复制 / Clipboard
+        - 合并转发 / WorkBuddy
+        - 自动收起 / Tray
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: 版本 / Versions
+      description: WeChat Inbox、Windows、Python、微信及相关 WorkBuddy 版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 使用模拟数据复现 / Steps with synthetic data
+      placeholder: 选择两个已下载的示例表格，一次复制，然后输入收件口令。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 预期与实际结果 / Expected and actual result
+    validations:
+      required: true

@@ -1,0 +1,22 @@
+name: 功能建议 / Feature request
+description: 说明你希望改善的收件流程
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 当前不方便的地方 / Problem
+      description: 请用虚构数据描述实际操作和预期结果。
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 建议的操作 / Proposed workflow
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: 需要接触哪些资料 / Data and privacy implications
