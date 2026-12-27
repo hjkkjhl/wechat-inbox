@@ -3,7 +3,7 @@
 **在电脑微信里选好资料，回到 Codex 说一句「微信复制好了」。**
 
 [![Windows CI](https://github.com/hjkkjhl/wechat-inbox/actions/workflows/ci.yml/badge.svg)](https://github.com/hjkkjhl/wechat-inbox/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/hjkkjhl/wechat-inbox?color=087d67&label=Release)](https://github.com/hjkkjhl/wechat-inbox/releases/latest)
+[![Release](https://img.shields.io/github/v/release/hjkkjhl/wechat-inbox?label=Release&color=087d67&logo=github)](https://github.com/hjkkjhl/wechat-inbox/releases/latest)
 [![MIT](https://img.shields.io/badge/License-MIT-11685c)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.13%20%7C%203.14-306998)](https://www.python.org/downloads/windows/)
 
@@ -18,9 +18,9 @@ WeChat Inbox 是一个 Windows 上的 Codex 技能。你可以把微信里刚收
 | 下载 | 适合谁 | 包内内容 |
 | --- | --- | --- |
 | **[轻量版](https://github.com/hjkkjhl/wechat-inbox/releases/latest/download/wechat-inbox-skill.zip)** | 大多数用户 | Codex 技能、安装脚本和指南，不含 EXE |
-| [Windows x64 完整版](https://github.com/hjkkjhl/wechat-inbox/releases/latest/download/wechat-inbox-windows-x64.zip) | 经常合并转发，希望 WorkBuddy 自动收起 | 轻量版全部内容，另附可选的托盘工具和状态脚本 |
+| [完整版](https://github.com/hjkkjhl/wechat-inbox/releases/latest/download/wechat-inbox-windows-x64.zip) | 经常合并转发，希望 WorkBuddy 自动收起 | 轻量版全部内容，另附可选的托盘工具和状态脚本 |
 
-两个包都支持复制和合并转发。**只用复制时，无需安装 WorkBuddy。** 完整版里的托盘工具单独启动，默认不设置登录自启。
+两个包都支持复制和合并转发。**只用复制时，无需安装 WorkBuddy。** 完整版里的托盘工具单独启动，默认不设置登录自启。[下载 SHA-256 校验值](https://github.com/hjkkjhl/wechat-inbox/releases/latest/download/SHA256SUMS)
 
 ## 第一次收件
 
