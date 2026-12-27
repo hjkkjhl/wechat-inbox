@@ -428,7 +428,30 @@ def read_clipboard(dest):
             ):
                 raise Unavailable("文件仍在更新，请下载完成后重新复制。")
         result["items"].append(shown)
-    result["complete"] = not result["skipped"]
+    # Weixin may silently drop part of a multi-selection before placing it on the clipboard.
+    mixed_images = kind == "mixed" and any(
+        item["type"]
+        in {
+            ".png",
+            ".bmp",
+            ".jpg",
+            ".jpeg",
+            ".webp",
+            ".gif",
+            ".avif",
+            ".heic",
+            ".heif",
+            ".tif",
+            ".tiff",
+        }
+        for item in result["items"]
+    )
+    if mixed_images:
+        result["notice"] = (
+            "图片和文字混合多选只能合并转发。剪贴板可能缺图或缺文字，不能确认收全。"
+            "请在电脑微信选「合并转发 → 其他应用 → WorkBuddy」，完成后说“微信转给你了”。"
+        )
+    result["complete"] = not result["skipped"] and not mixed_images
     return result
 
 

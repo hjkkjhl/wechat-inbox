@@ -15,7 +15,8 @@ Use x64 Windows, desktop Weixin, a local Codex environment with access to your f
 
 | Use case | Weixin action | Codex request |
 | --- | --- | --- |
-| Messages, an image or several downloaded files | Select and copy once | `Read my WeChat clipboard and compare these files.` |
+| Text only, a single image, or several downloaded files | Select and copy once | `Read my WeChat clipboard and compare these files.` |
+| Images mixed with text | Merge and forward to WorkBuddy only | Read my WeChat forward. |
 | A forwarded chat card with attachments | Forward to Other apps → WorkBuddy and wait for the card to finish preparing | `Read my WeChat forward and list action items.` |
 
 A copied chat card may contain only its title. For the full conversation use the second route. You do not have to send the draft inside WorkBuddy. Older archives require explicit selection. Your account, versions and install paths may affect availability.

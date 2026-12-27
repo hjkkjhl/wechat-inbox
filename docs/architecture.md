@@ -29,7 +29,7 @@ python.exe -I -X utf8 $reader --pick <ID> --check-only
 
 | 字段或状态 | 含义 |
 | --- | --- |
-| `ok` / `partial` | 数据可读，或有被跳过的条目。两种情况都返回退出码 0，调用方应检查 `skipped` |
+| `ok` / `partial` | 数据可读，或存在跳过项、图文混合复制等不完整风险。两种情况都返回退出码 0，调用方应检查 `notice` 和 `skipped` |
 | `list` | 候选包元数据，退出码 0 |
 | `not_ready` / `error` | 当前请求尚未就绪或失败，退出码 1。参数错误由 argparse 返回 2 |
 | `work_dir` | 本次独立输出目录。只校验时为 null |
@@ -40,6 +40,8 @@ python.exe -I -X utf8 $reader --pick <ID> --check-only
 按返回的 `path` 查看附件内容，阅读前核实用户意图。`complete` 只表示此次提供的条目处理情况，不能证明微信交付了原始会话中的每一项。
 
 ## 复制
+
+**图片与文字混合多选只支持合并转发。** 即使剪贴板同时给出文字和文件，也无法核对微信没有交出的消息。遇到这种情况按可能缺件处理，不能将 mixed 当作成功收全的标志。
 
 先验证剪贴板所有者为 Program Files 下的 `Tencent\Weixin\Weixin.exe` 或 `Tencent\WeChat\WeChat.exe`。在同一次打开中取得文件列表或图像以及可能伴随的 Unicode 文字。真实文件优先于预览，重复的文件名和路径会被过滤。不会解析微信私有剪贴板格式。
 

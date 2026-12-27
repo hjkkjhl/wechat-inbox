@@ -239,9 +239,13 @@ with tempfile.TemporaryDirectory(dir=base, prefix="clip-") as tmp:
         and len(rec["items"]) == 2
         and Path(rec["items"][0]["path"]).read_bytes() == png
         and Path(rec["items"][1]["path"]).read_bytes() == chat.encode("utf-8"),
-        "Single clipboard opening preserves the entire transcript and real PNG",
+        "Preserves only the text and image actually offered in this snapshot",
     )
     shape = rec["items"][1]["structure"]
+    ok(
+        m["status"] == "partial" and not rec["complete"] and "合并转发" in rec["notice"],
+        "Image and text multi-selection warns users to forward instead of claiming completeness",
+    )
     ok(
         shape["time_marks"] == 6
         and shape["paragraphs"] == 6

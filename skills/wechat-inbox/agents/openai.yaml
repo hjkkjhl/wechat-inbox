@@ -1,6 +1,6 @@
 interface:
   display_name: "微信收件"
-  short_description: "读取电脑微信刚复制的文件、文字、图片，或转给 WorkBuddy 的聊天记录"
+  short_description: "读取微信复制的纯文字、单图或文件。图文混合多选只能转发给 WorkBuddy"
   default_prompt: "用 $wechat-inbox 读取我刚从微信复制给你的资料，简要说明内容和附件。"
 policy:
   allow_implicit_invocation: true

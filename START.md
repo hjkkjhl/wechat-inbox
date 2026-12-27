@@ -7,7 +7,7 @@
 1. 使用 Windows x64、电脑微信、能访问本机文件的 Codex，以及可通过 `python.exe` 启动的 Python 3.13 或 3.14。请先完整解压。
 2. 双击 `install.cmd`，或在本目录运行 `python.exe -I -X utf8 install.py`。默认只在当前用户的 Codex 技能目录添加 wechat-inbox。第一次使用请新开 Codex 对话。
 3. 在微信中复制一段不敏感的文字，直接手打「微信复制好了，帮我概括」。需要明确指定技能时可输入「用 $wechat-inbox 读取我刚从微信复制的资料」。
-4. 多个文件先下载完成，再多选并一次复制。整张「聊天记录」卡片可能只复制到标题。此时点微信的转发菜单，选「其他应用 → WorkBuddy」，等卡片准备好，无需点发送。回到 Codex 说「微信转给你了」。
+4. 多个文件先下载完成，再多选并一次复制。图片和文字混合多选只能合并转发。整张「聊天记录」卡片可能只复制到标题。此时点微信的转发菜单，选「其他应用 → WorkBuddy」，等卡片准备好，无需点发送。回到 Codex 说「微信转给你了」。
 
 ## 可选设置
 
@@ -18,6 +18,6 @@
 
 ## Quick start
 
-Extract the entire archive. On x64 Windows with Python 3.13 or 3.14, Weixin and local Codex, run `python.exe -I -X utf8 install.py`. Open a new Codex chat. Copy an item in Weixin and type `$wechat-inbox read my WeChat clipboard`. For bundled history, forward to WorkBuddy, wait for its card and type `$wechat-inbox read my WeChat forward`. Sending the draft in WorkBuddy is unnecessary. A copied card may contain only its title.
+Extract the entire archive. On x64 Windows with Python 3.13 or 3.14, Weixin and local Codex, run `python.exe -I -X utf8 install.py`. Open a new Codex chat. Copy an item in Weixin and type `$wechat-inbox read my WeChat clipboard`. For mixed image and text selections, use merged forwarding only. For bundled history, forward to WorkBuddy, wait for its card and type `$wechat-inbox read my WeChat forward`. Sending the draft in WorkBuddy is unnecessary. A copied card may contain only its title.
 
 The optional Windows bundle includes a tray app. It starts only when you launch it. Disable startup from the tray before quitting and removing it. Use `python.exe -I -X utf8 install.py --uninstall` to remove the managed skill. Review and remove temporary copies separately.
